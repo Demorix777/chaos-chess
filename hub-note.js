@@ -4,9 +4,9 @@
   if (window.top !== window.self) return;
   var lang = (localStorage.getItem("hub_lang") || "ru").slice(0, 2);
   var texts = {
-    ru: "Онлайн здесь отключён — в каталоге нет сервера игры. Работают «Играть с ботом» и «Играть вдвоём на одном ПК».",
-    en: "Online is off here — the catalogue has no game server. Use \u201cPlay vs bot\u201d or \u201ctwo players, one PC\u201d.",
-    es: "El modo online está apagado: el catálogo no tiene servidor. Usa \u201cjugar contra el bot\u201d o \u201cdos jugadores en un PC\u201d."
+    ru: "Онлайн здесь отключён — на GitHub Pages нет сервера игры. Работают «Играть с ботом» и «Играть вдвоём на одном ПК».",
+    en: "Online is off here — GitHub Pages has no game server. Use \u201cPlay vs bot\u201d or \u201ctwo players, one PC\u201d.",
+    es: "El modo online está apagado: GitHub Pages no tiene servidor. Usa \u201cjugar contra el bot\u201d o \u201cdos jugadores en un PC\u201d."
   };
   var css = document.createElement("style");
   css.textContent = [
